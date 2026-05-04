@@ -1,0 +1,16 @@
+dataset_name: huggan/few-shot-cat
+dataset_split: train
+image_size: 64
+train_batch_size: 16
+eval_batch_size: 16
+num_epochs: 250
+learning_rate: 0.0001
+lr_warmup_steps: 200
+save_image_epochs: 25
+save_model_epochs: 50
+train_timesteps: 1000
+beta_schedule: linear
+block_out_channels: [64, 128, 256, 256]
+layers_per_block: 2
+seed: 42
+output_dir: runs/cats_baseline

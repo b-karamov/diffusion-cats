@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=70", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "diffusion-cats"
+version = "0.1.0"
+description = "DDPM/DDIM для генерации изображений котов"
+requires-python = ">=3.12,<3.13"
+readme = "README.md"
+
+[tool.setuptools.packages.find]
+where = ["src"]
